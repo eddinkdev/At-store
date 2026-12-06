@@ -1,0 +1,29 @@
+AT STORE — site (demonstração de conceito)
+
+COMO ABRIR
+Abra a pasta e dê duplo clique em index.html. Precisa de internet apenas para as fontes (Google Fonts).
+
+ESTRUTURA
+index.html      Início, produtos, animação do anel ao rolar, produto em destaque
+servicos.html   Serviços: encomendas, política, taxa, tempo e entrega ao domicílio (textos de demonstração, valores a definir)
+sobre.html      Página "Sobre nós" (texto fictício de demonstração)
+contacto.html   Página de contacto com formulário que abre o WhatsApp
+css/style.css   Estilos e cores (variáveis no topo, na secção :root)
+js/lenis.min.js Biblioteca Lenis 1.3.27 (rolagem suave)
+js/products.js  LISTA DE PRODUTOS (edite aqui)
+js/main.js      Animações, WhatsApp e vídeo ao rolar
+assets/         logo.jpg, vídeo do hero (hero.mp4) e frames/ (sequência do anel que roda ao rolar)
+
+COMO ADICIONAR / TROCAR PRODUTOS (e fotos)
+Abra js/products.js (com o Bloco de Notas ou outro editor). Há instruções no topo.
+Copie uma linha { nome, preco, descricao, foto }, cole por baixo e edite.
+Fotos: coloque o ficheiro em assets/produtos/ e escreva o caminho em foto:.
+Os produtos, preços e imagens atuais são FICTÍCIOS.
+
+COMO TROCAR OS VÍDEOS
+Substitua assets/video/hero.mp4 (mesmo nome). Sem áudio e leve.
+O anel ao rolar usa as imagens de assets/frames/ (f000.webp ... f072.webp).
+
+PARA PUBLICAR
+Envie a pasta inteira para o alojamento (a ligação ao vídeo exige um servidor que aceite pedidos parciais, a maioria aceita).
+WhatsApp: +244 953 328 979. Não publicar como site oficial sem autorização da AT STORE.

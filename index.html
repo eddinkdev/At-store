@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AT STORE — Elegância em Cada Detalhe</title>
+<link rel="icon" href="assets/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="loader" aria-hidden="true"><img src="assets/logo.jpg" alt="" width="130" height="130"></div>
+<div id="cur" aria-hidden="true"></div>
+<header id="hd">
+  <div class="wrap nav">
+    <a href="index.html" class="logo" aria-label="AT STORE início"><img src="assets/logo.jpg" alt="AT STORE" width="56" height="56"></a>
+    <button id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a class="cur" href="index.html">Início</a><a href="index.html#collection">Produtos</a><a href="servicos.html">Serviços</a><a href="sobre.html">Sobre</a><a href="contacto.html">Contacto</a>
+      <a class="btn fill mag wal" href="https://wa.me/244953328979" target="_blank" rel="noopener">Encomendar</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<section class="hero" id="home"><video id="hv" class="hv" src="assets/video/hero.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video><div class="vg"></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow rv">Loja angolana de encomendas</span>
+      <h1 class="split" id="h1">Os seus desejos.<br><span class="gold">A nossa prioridade.</span></h1>
+      <p class="lead rv" style="--d:.5s">Loja de encomendas 100% Online. Escolha os seus produtos e encomende de forma simples, Entregas feitas ao dimicílio.</p>
+      <div class="cta rv" style="--d:.65s">
+        <a class="btn fill mag" href="index.html#collection">Explorar Produtos</a>
+        <a class="btn line mag" href="sobre.html">Conhecer a AT STORE</a>
+      </div>
+    </div>
+    <div class="stage" id="stage" aria-hidden="true">
+      <div class="ring"></div><img src="assets/logo.jpg" class="orb" alt="Logótipo AT STORE">
+      </div>
+  </div>
+  <span class="scroll">Deslizar</span>
+</section>
+
+<section class="strip" aria-label="Destaques"><div class="wrap"><div class="it rv"><b>Encomendas pelo WhatsApp</b><span>Peça informações e encomende de forma direta.</span></div><div class="it rv" style="--d:.08s"><b>Entrega ao domicílio</b><span>Sujeita a confirmação da zona e das condições.</span></div><div class="it rv" style="--d:.16s"><b>Atendimento direto</b><span>Fale com a equipa da AT STORE pelo +244 953 328 979.</span></div><div class="it rv" style="--d:.24s"><b>Produtos selecionados</b><span>Apresentados com cuidado e atenção ao detalhe.</span></div></div></section>
+<section id="collection"><div class="pbg"><div><canvas id="sv" aria-hidden="true"></canvas></div></div>
+  <div class="wrap">
+    <div class="sh"><span class="eyebrow rv">Os Produtos</span><h2 class="rv">Os nossos produtos</h2><p class="rv">Consulte os produtos de demonstração e peça informações ou encomende pelo WhatsApp.</p></div>
+    <div class="grid" id="grid"></div>
+    <p class="note rv">Conteúdo de demonstração: produtos, preços e imagens são provisórios e não representam o stock real da AT STORE.</p>
+  </div>
+</section>
+
+<section class="feat" id="featured">
+  <div class="wrap fg">
+    <div class="fimg rv" id="fimg"><div id="fart" style="display:contents"></div><span class="badge">Destaque · Demo</span></div>
+    <div>
+      <span class="eyebrow rv">Peça em destaque</span>
+      <h2 class="rv" id="ftitle"></h2>
+      <p class="rv" id="fdesc" style="color:var(--mute)"></p>
+      <ul class="rv"><li>Apresentado com cuidado e atenção</li><li>Encomenda direta pelo WhatsApp</li><li>Item provisório para demonstração do conceito</li></ul>
+      <div class="fp rv" id="fprice"></div>
+      <div class="cta rv"><a class="btn wa mag" id="fwa" target="_blank" rel="noopener" href="#">Perguntar no WhatsApp</a></div>
+    </div>
+  </div>
+</section>
+<section style="background:var(--bg2)"><div class="wrap"><div class="sh"><span class="eyebrow rv">Como encomendar</span><h2 class="rv">Encomendar é simples</h2></div><div class="steps s4"><div class="step rv" style="--d:0.0s"><b>01</b><h3>Escolha o produto</h3><p>Consulte os produtos e escolha o que pretende.</p></div><div class="step rv" style="--d:0.1s"><b>02</b><h3>Contacte-nos</h3><p>Envie mensagem pelo WhatsApp, +244 953 328 979.</p></div><div class="step rv" style="--d:0.2s"><b>03</b><h3>Confirme os detalhes</h3><p>Valor, prazo e entrega são combinados no atendimento.</p></div><div class="step rv" style="--d:0.30000000000000004s"><b>04</b><h3>Receba a encomenda</h3><p>Acompanhamos o pedido até à conclusão.</p></div></div></div></section>
+<section class="band"><div class="wrap"><div><h2>Tem dúvidas ou quer encomendar?</h2><p>Fale com a AT STORE pelo WhatsApp: +244 953 328 979.</p></div><a class="btn wa mag wal" href="#" target="_blank" rel="noopener">Falar no WhatsApp</a></div></section>
+
+
+
+
+</main>
+<footer>
+  <div class="wrap fgrid">
+    <div><img src="assets/logo.jpg" class="flogo" alt="AT STORE" width="88" height="88"><p style="color:var(--mute);font-size:.9rem;margin:.6rem 0 0">Elegância em cada detalhe.</p></div>
+    <nav aria-label="Rodapé"><div class="lbl">Navegar</div><a href="index.html">Início</a><a href="index.html#collection">Produtos</a><a href="servicos.html">Serviços</a><a href="sobre.html">Sobre</a><a href="contacto.html">Contacto</a></nav>
+    <nav aria-label="Contacto"><div class="lbl">Contacto</div><a class="wal" href="https://wa.me/244953328979" target="_blank" rel="noopener">WhatsApp +244 953 328 979</a><span>Alicia Tavares, CEO</span></nav>
+  </div>
+  <div class="wrap"><small>© 2026 AT STORE. Todos os direitos reservados. Demonstração de conceito: conteúdo provisório, não é o site oficial.</small></div>
+</footer>
+<a id="wa" class="wal" href="https://wa.me/244953328979" target="_blank" rel="noopener" aria-label="Conversar com a AT STORE no WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-4.8A9 9 0 1 1 8 19.5z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1.2-1.6-2.2-1.1-.9.8c-1-.4-2-1.4-2.4-2.4l.8-.9-1.1-2.2z" fill="currentColor" stroke="none"/></svg></a>
+<dialog id="qv" data-lenis-prevent aria-label="Detalhes do produto"><button class="x" id="qx" aria-label="Fechar">×</button><div class="qv"><div class="art" id="qart"></div><div class="tx"><span class="eyebrow">Vista rápida · Demo</span><h3 id="qt"></h3><div class="fp" id="qp"></div><p id="qd" style="color:var(--mute);margin:0"></p><a class="btn wa" id="qw" target="_blank" rel="noopener" href="#">Perguntar no WhatsApp</a></div></div></dialog>
+<script src="js/lenis.min.js"></script>
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

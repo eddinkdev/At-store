@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contacto — AT STORE</title>
+<link rel="icon" href="assets/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="loader" aria-hidden="true"><img src="assets/logo.jpg" alt="" width="130" height="130"></div>
+<div id="cur" aria-hidden="true"></div>
+<header id="hd">
+  <div class="wrap nav">
+    <a href="index.html" class="logo" aria-label="AT STORE início"><img src="assets/logo.jpg" alt="AT STORE" width="56" height="56"></a>
+    <button id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="index.html">Início</a><a href="index.html#collection">Produtos</a><a href="servicos.html">Serviços</a><a href="sobre.html">Sobre</a><a class="cur" href="contacto.html">Contacto</a>
+      <a class="btn fill mag wal" href="https://wa.me/244953328979" target="_blank" rel="noopener">Encomendar</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="pgwrap"><section class="pg"><div class="wrap">
+<div class="sh"><span class="eyebrow rv">Contacto</span><h1 class="rv" style="font-size:clamp(2.6rem,6vw,5rem);margin:.9rem 0 1rem">Contacte-nos <span class="gold">para encomendar.</span></h1><p class="rv">Tem alguma dúvida ou encontrou algo de que gostou? Fale com a AT STORE.</p></div>
+<div class="cgrid"><div class="rv"><h2 style="font-size:2.4rem">WhatsApp</h2><p style="color:var(--mute)">O canal mais rápido para pedir informações e fazer a sua encomenda.</p><p class="fp" style="margin:.6rem 0 1.6rem">+244 953 328 979</p><a class="btn wa mag wal" href="#" target="_blank" rel="noopener">Fale connosco no WhatsApp</a><div class="facts rv" style="margin-top:2rem;padding:1.2rem 1.4rem"><dl><div><dt>Responsável</dt><dd>Alicia Tavares, CEO</dd></div><div><dt>País</dt><dd>Angola</dd></div><div><dt>Atendimento</dt><dd>Pelo WhatsApp</dd></div><div><dt>Horário</dt><dd>Consulte-nos pelo WhatsApp</dd></div></dl></div></div>
+<div class="cc rv"><h3 style="font-size:1.8rem">Escreva a sua mensagem</h3><div><label for="cn">O seu nome</label><input id="cn" autocomplete="name"></div><div><label for="cp">Produto de interesse</label><select id="cp"></select></div><div><label for="cm">Mensagem</label><textarea id="cm" rows="3"></textarea></div><a class="btn wa" id="cs" target="_blank" rel="noopener" href="#">Enviar pelo WhatsApp</a></div></div>
+</div></section></div>
+</main>
+<footer>
+  <div class="wrap fgrid">
+    <div><img src="assets/logo.jpg" class="flogo" alt="AT STORE" width="88" height="88"><p style="color:var(--mute);font-size:.9rem;margin:.6rem 0 0">Elegância em cada detalhe.</p></div>
+    <nav aria-label="Rodapé"><div class="lbl">Navegar</div><a href="index.html">Início</a><a href="index.html#collection">Produtos</a><a href="servicos.html">Serviços</a><a href="sobre.html">Sobre</a><a href="contacto.html">Contacto</a></nav>
+    <nav aria-label="Contacto"><div class="lbl">Contacto</div><a class="wal" href="https://wa.me/244953328979" target="_blank" rel="noopener">WhatsApp +244 953 328 979</a><span>Alicia Tavares, CEO</span></nav>
+  </div>
+  <div class="wrap"><small>© 2026 AT STORE. Todos os direitos reservados. Demonstração de conceito: conteúdo provisório, não é o site oficial.</small></div>
+</footer>
+<a id="wa" class="wal" href="https://wa.me/244953328979" target="_blank" rel="noopener" aria-label="Conversar com a AT STORE no WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-4.8A9 9 0 1 1 8 19.5z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1.2-1.6-2.2-1.1-.9.8c-1-.4-2-1.4-2.4-2.4l.8-.9-1.1-2.2z" fill="currentColor" stroke="none"/></svg></a>
+<dialog id="qv" data-lenis-prevent aria-label="Detalhes do produto"><button class="x" id="qx" aria-label="Fechar">×</button><div class="qv"><div class="art" id="qart"></div><div class="tx"><span class="eyebrow">Vista rápida · Demo</span><h3 id="qt"></h3><div class="fp" id="qp"></div><p id="qd" style="color:var(--mute);margin:0"></p><a class="btn wa" id="qw" target="_blank" rel="noopener" href="#">Perguntar no WhatsApp</a></div></div></dialog>
+<script src="js/lenis.min.js"></script>
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
